@@ -334,6 +334,46 @@ const articles = [
       ["quote","محبت یہ نہیں کہ کوئی شخص آپ کو ہر روز خوشی کا احساس دلائے۔ محبت یہ بھی ہے کہ زندگی کے مشکل ترین دنوں میں وہ آپ کے لیے سکون، نرمی اور رحمت کا ذریعہ بنے۔"],
       ["p","یہی محبت ہے، اور شاید ہم اسے سمجھنے میں کہیں بہت پیچھے رہ گئے ہیں۔"]
     ]
+  },
+  {
+    id: "dar-e-nijat-repentance-mercy-reform",
+    title: "Dar-e-Nijat — Repentance, Mercy, and Human Reform",
+    category: "Faith-Relationships",
+    date: "6 December 2026",
+    language: "English · Urdu",
+    excerpt: "Why closing the door of repentance on others contradicts the spirit of Islam, and why genuine reform deserves room to grow.",
+    en: [
+      ["p","Whether men or women, many people today struggle to accept that even after committing a sin, the door of repentance remains open for a human being—and that Allah Almighty can bring someone into our lives who pulls us out of misguidance toward goodness, becomes a means of our reform, and opens the path of salvation for us."],
+      ["p","The real problem is that some people have fallen so deeply under the influence of their own nafs, desires, and Shaytan that no room remains in their hearts for wishing others well or hoping for their reform. Yet the teachings of Islam are the exact opposite. Does our religion teach us that if someone sins, we should reject them so harshly that they abandon even the thought of repentance? Is permanently condemning a sinner based on their past what religiousness looks like?"],
+      ["p","In Surah Az-Zumar, verse 53, Allah Almighty addresses His sinful servants and tells them not to despair of His mercy, for indeed Allah forgives all sins. And in Surah Al-Furqan, verse 70, there is glad tidings for those who repent, believe, and do righteous deeds."],
+      ["p","Then who are we to close the doors of Allah's mercy on another human being?"],
+      ["p","This is precisely where the difference between the true spirit of religion and the rigid, extremist mindset presented by some people becomes clear. When the very same situation is placed before someone who possesses the spirit of faith, wisdom, patience, and an awareness of human reform, their reaction can be completely different. Both follow the same religion; the difference lies not in the religion itself, but in how it is understood, practiced, and conveyed to others."],
+      ["p","Allah Almighty is Most Forgiving and Most Merciful, and a practical reflection of His mercy is also seen in the character of His righteous servants. One of the finest examples of this is found in the life of Hazrat Abu Bakr Siddiq (RA)."],
+      ["p","After the incident of Ifk, when Hazrat Abu Bakr (RA) learned that Mistah ibn Uthathah (RA) was among those who had taken part in spreading the slander against Hazrat Aisha (RA), he was naturally deeply hurt and decided to stop supporting him financially. Yet when Allah Almighty revealed Surah An-Nur, verse 22, encouraging forgiveness and overlooking faults, Hazrat Abu Bakr (RA) submitted to Allah's command and resumed his financial support."],
+      ["p","What is worth reflecting upon here is that Hazrat Abu Bakr (RA) did not place his personal pain and hurt above Allah's command. He set aside a past mistake and chose the path of forgiveness and forbearance. This is the character that teaches us that killing hope for someone's reform and permanently tying them to their past is not what Islamic ethics demand."],
+      ["p","In the drama Dar-e-Nijat, the matter of Abu Bakr and Zaryab can also be viewed in this same light. The way Abu Bakr's character understands the difference between the past and the present compels us to ask: why should the possibility of change and reform in a person's life be rejected solely because of their past? Remembering someone's past and turning their present into a permanent punishment for that past are two very different things."],
+      ["p","However, this certainly does not mean that sin should be taken lightly, that what is haram should be declared permissible, or that one's desires should be dressed in religious justification under the name of repentance. Repentance itself demands that a person acknowledge their mistake, feel genuine remorse, strive to leave it behind, and take steps toward reform."],
+      ["p","As for those who do not even try to guard their own eyes from what is haram, yet are the first to pass verdicts on the past, character, and sins of others—they too need to look within themselves. Because religion is not merely about hunting for the slips of others; it is also about reforming oneself."],
+      ["p","In the end, it comes down to this: calling a sin a sin is necessary, but closing the path of repentance on a sinner is not religion. Instead of defining a person solely by their past, we should also look at their present, their remorse, and their effort to change. For in the name of the very religion that forbade us from despairing of Allah's mercy, how can we push another human being into the darkness of despair?"],
+      ["quote","Perhaps one of the doors to salvation is this: instead of extinguishing hope for the reform of others, we give them the space to return toward goodness."],
+      ["p","— Sufyan Khan Sadozai"]
+    ],
+    ur: [
+      ["p","مرد ہو یا عورت، بہت سے لوگ آج یہ بات ہضم نہیں کر پا رہے کہ گناہ ہو جانے کے بعد بھی انسان کے لیے توبہ کا دروازہ کھلا رہتا ہے، اور یہ کہ اللہ تعالیٰ کسی ایسے انسان کو بھی ہماری زندگی کا حصہ بنا سکتا ہے جو ہمیں گمراہی سے نکال کر خیر کی طرف لے جائے، ہماری اصلاح کا ذریعہ بنے اور ہمارے لیے نجات کے راستے کا سبب بن جائے۔"],
+      ["p","مسئلہ دراصل یہ ہے کہ بعض لوگ اپنے نفس، خواہشات اور شیطان کے اس قدر زیرِ اثر آ چکے ہیں کہ ان کے دلوں میں دوسروں کی اصلاح اور خیر خواہی کی گنجائش ہی باقی نہیں رہی۔ حالانکہ اسلام کی تعلیمات تو اس کے بالکل برعکس ہیں۔ کیا دین ہمیں یہ سکھاتا ہے کہ اگر کوئی انسان گناہ کر بیٹھے تو اسے اس قدر دھتکار دو کہ وہ توبہ کا خیال بھی اپنے دل سے نکال دے؟ کیا کسی گناہ گار کو اس کے ماضی کی بنیاد پر ہمیشہ کے لیے رد کر دینا ہی دین داری ہے؟"],
+      ["p","اللہ تعالیٰ تو سورۃ الزمر کی آیت 53 میں اپنے گناہ گار بندوں کو مخاطب کرکے فرماتا ہے کہ اللہ کی رحمت سے مایوس نہ ہو، بے شک اللہ تمام گناہوں کو بخشنے والا ہے۔ پھر سورۃ الفرقان کی آیت 70 میں ان لوگوں کے لیے بھی خوش خبری ہے جو توبہ کریں، ایمان لائیں اور نیک اعمال اختیار کریں۔"],
+      ["p","تو پھر ہم کون ہوتے ہیں کسی انسان کے لیے اللہ کی رحمت کے دروازے بند کرنے والے؟"],
+      ["p","یہی وہ مقام ہے جہاں دین کی اصل روح اور بعض لوگوں کی پیش کردہ شدت پسندانہ سوچ میں فرق نمایاں ہوتا ہے۔ جب یہی معاملہ کسی ایسے شخص کے سامنے رکھا جائے جس کے اندر دین کی روح، حکمت، برداشت اور انسان کی اصلاح کا شعور موجود ہو، تو ممکن ہے اس کا ردِعمل بالکل مختلف ہو۔ حالانکہ دین دونوں کا ایک ہی ہے؛ فرق دین میں نہیں بلکہ اسے سمجھنے، اپنانے اور دوسروں تک پہنچانے کے انداز میں ہے۔"],
+      ["p","اللہ تعالیٰ غفور و رحیم ہے، اور اس کی رحمت کا ایک عملی عکس ہمیں اس کے نیک بندوں کے کردار میں بھی دکھائی دیتا ہے۔ اس کی ایک بہترین مثال حضرت ابوبکر صدیقؓ کی زندگی میں ملتی ہے۔"],
+      ["p","واقعۂ افک کے بعد جب حضرت ابوبکرؓ کو معلوم ہوا کہ مسطح بن اثاثہؓ بھی ان لوگوں میں شامل تھے جنہوں نے حضرت عائشہؓ کے خلاف بہتان کے معاملے میں حصہ لیا، تو فطری طور پر انہیں شدید صدمہ پہنچا اور انہوں نے ان کی مالی مدد بند کرنے کا ارادہ کر لیا۔ لیکن جب اللہ تعالیٰ نے سورۃ النور کی آیت 22 نازل فرمائی اور معاف کرنے اور درگزر کرنے کی ترغیب دی، تو حضرت ابوبکرؓ نے اللہ کے حکم کے سامنے سرِ تسلیم خم کیا اور دوبارہ ان کی مالی مدد شروع کر دی۔"],
+      ["p","یہاں غور کرنے کی بات یہ ہے کہ حضرت ابوبکرؓ نے اپنے ذاتی دکھ اور تکلیف کو اللہ کے حکم سے بالاتر نہیں رکھا۔ انہوں نے ماضی میں ہونے والی غلطی کو نظرانداز کرکے معافی اور درگزر کا راستہ اختیار کیا۔ یہی وہ کردار ہے جو ہمیں بتاتا ہے کہ کسی انسان کی اصلاح کی امید ختم کر دینا اور اسے ہمیشہ اس کے ماضی کے ساتھ باندھ کر رکھنا اسلامی اخلاق کا تقاضا نہیں۔"],
+      ["p","ڈرامہ درِ نجات میں بھی ابوبکر اور زریاب کے معاملے کو اسی تناظر میں دیکھا جا سکتا ہے۔ ابوبکر کا کردار جس انداز سے ماضی اور حال کے فرق کو سمجھتا ہے، وہ ہمیں یہ سوچنے پر مجبور کرتا ہے کہ کسی انسان کی زندگی میں تبدیلی اور اصلاح کے امکان کو محض اس کے ماضی کی بنیاد پر کیوں رد کر دیا جائے؟ کسی کے ماضی کو یاد رکھنا اور اس کے حال کو اسی ماضی کی سزا بنائے رکھنا، دونوں الگ باتیں ہیں۔"],
+      ["p","البتہ اس کا مطلب ہرگز یہ نہیں کہ گناہ کو معمولی سمجھ لیا جائے، حرام کو جائز قرار دے دیا جائے یا توبہ کے نام پر اپنی خواہشات کو مذہب کا لبادہ پہنا دیا جائے۔ توبہ کا تقاضا ہی یہ ہے کہ انسان اپنی غلطی تسلیم کرے، اس پر نادم ہو، اسے چھوڑنے کی کوشش کرے اور اپنی اصلاح کی طرف قدم بڑھائے۔"],
+      ["p","اور جہاں تک ان لوگوں کا تعلق ہے جو اپنی نگاہوں کو حرام سے بچانے کی کوشش تک نہیں کرتے، مگر دوسروں کے ماضی، کردار اور گناہوں پر فتوے صادر کرنے میں سب سے آگے ہوتے ہیں، تو انہیں بھی اپنے گریبان میں جھانکنے کی ضرورت ہے۔ کیونکہ دین صرف دوسروں کی لغزشیں تلاش کرنے کا نام نہیں، اپنی اصلاح کا نام بھی ہے۔"],
+      ["p","آخر میں بات صرف اتنی ہے کہ گناہ کو گناہ کہنا ضروری ہے، لیکن گناہ گار کے لیے توبہ کا راستہ بند کرنا دین نہیں۔ انسان کو اس کے ماضی سے پہچاننے کے بجائے اس کے حال، اس کی ندامت اور اس کی اصلاح کی کوشش کو بھی دیکھنا چاہیے۔ کیونکہ جس دین نے ہمیں اللہ کی رحمت سے مایوس ہونے سے منع کیا ہے، اسی دین کے نام پر ہم کسی دوسرے انسان کو مایوسی کے اندھیروں میں کیسے دھکیل سکتے ہیں؟"],
+      ["quote","شاید نجات کا ایک دروازہ یہی ہے کہ ہم دوسروں کی اصلاح کی امید ختم کرنے کے بجائے انہیں خیر کی طرف لوٹنے کا موقع دیں۔"],
+      ["p","سُفیان خان سدوزئی~"]
+    ]
   }
 ];
 
