@@ -378,7 +378,7 @@ const articles = [
   {
     id: "after-graduation-race-for-rizq-or-peace-of-life",
     title: "After Graduation: The Race for Rizq or Peace of Life?",
-    category: "Career & Reflection",
+    category: "Career-and-Reflection",
     date: "24 December 2026",
     language: "English · Urdu",
     excerpt: "A reflection for graduates on tawakkul, practical skills, health, and why chasing wealth at the cost of peace misses the point of life.",
